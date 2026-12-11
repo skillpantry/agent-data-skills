@@ -110,10 +110,8 @@ Everything is local file reads. No API calls, no runtime cost.
 
 ## License
 
-- The samples in this repository are free. Use them in your own agents and
-  projects, including commercial ones, and publish outputs made with them.
-- Do not redistribute the sample files themselves as a standalone product, and
-  do not resell them.
+- The samples in this repository are licensed under the MIT License (see
+  `LICENSE`). Use, copy, and redistribute them freely, including commercially.
 - The full packs are governed by the `TERMS-AND-LICENSE.md` inside each pack:
   same usage rights for your own agents/projects, no redistribution or resale
   of the data files, provided as-is with no warranty of accuracy. Prices are
