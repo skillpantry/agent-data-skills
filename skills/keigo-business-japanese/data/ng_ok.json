@@ -1,0 +1,62 @@
+{
+  "count": 5,
+  "note": "Each entry: a draft an agent plausibly writes (ng), the corrected version (ok), and why. Categories: double_honorific, humble_misuse, uchi_soto, register, cushion, word_form, over_polite. SAMPLE: 5 of 25 entries. Each entry also carries a severity: 'error' or 'preference' (recommended form).",
+  "version": "1.0.0",
+  "entries": [
+    {
+      "category": "double_honorific",
+      "severity": "error",
+      "id": "ng-01",
+      "ng": "先ほどお送りした資料をご覧になられましたでしょうか。",
+      "ok": "先ほどお送りした資料をご覧になりましたでしょうか。",
+      "reason_en": "'Go-ran ni naru' is already a respectful form; adding '-rareru' makes it a double honorific.",
+      "reason_jp": "「ご覧になる」自体が尊敬表現で、「れる」が重なると二重敬語になる。",
+      "scene_en": "Email to a client, writing that they looked at the materials",
+      "scene_jp": "取引先へのメールで、相手が資料を見たことを書く場面"
+    },
+    {
+      "category": "humble_misuse",
+      "severity": "error",
+      "id": "ng-08",
+      "ng": "先方の担当者は、来月から価格が変わると申しました。",
+      "ok": "先方の担当者は、来月から価格が変わるとおっしゃいました。",
+      "reason_en": "'Mousu' is a humble form used only for one's own side's actions, not the other party's. For the client's speech, the respectful 'ossharu' is correct.",
+      "reason_jp": "「申す」は自分の側の行為をへりくだる謙譲語で、相手の行為には使えない。相手の「言う」には尊敬語の「おっしゃる」を使う。",
+      "scene_en": "Reporting to one's own supervisor what a client's representative said",
+      "scene_jp": "取引先の担当者が言ったことを、自分の上司に報告する場面"
+    },
+    {
+      "category": "uchi_soto",
+      "severity": "error",
+      "id": "ng-14",
+      "ng": "当日の説明は、担当の佐藤さんがいたします。",
+      "ok": "当日の説明は、担当の佐藤がいたします。",
+      "reason_en": "When introducing one's own staff to outsiders, they are treated as insiders, so the name takes no '-san' suffix.",
+      "reason_jp": "社外の人に対して自社の人間を紹介するときは身内扱いにし、名前への「さん」付けはしない。",
+      "scene_en": "Introducing one's own staff member in an email to a client",
+      "scene_jp": "取引先へのメールで、自社の担当者を紹介する場面"
+    },
+    {
+      "category": "cushion",
+      "severity": "preference",
+      "id": "ng-20",
+      "ng": "見積書を明日までに送ってください。",
+      "ok": "お手数ですが、見積書を明日までに送っていただけますでしょうか。",
+      "reason_en": "A bare imperative is not a grammatical error, but it sounds blunt in a business request. Adding a cushion phrase and using the request form 'itadakemasu deshou ka' is the more polite, recommended form.",
+      "reason_jp": "依頼を直接命令の形で書くのは文法の誤りではないが、ビジネスでは失礼に響く。クッション言葉を添えて「いただけますでしょうか」と依頼形にするのが、より丁寧な推奨形である。",
+      "scene_en": "An email asking a client to send some materials",
+      "scene_jp": "取引先に資料の送付を依頼するメール"
+    },
+    {
+      "category": "word_form",
+      "severity": "error",
+      "id": "ng-24",
+      "ng": "この案件は、私では役不足かもしれません。",
+      "ok": "この案件は、私では力不足かもしれません。",
+      "reason_en": "'Yakubusoku' literally means one's ability exceeds the role; using it to mean lacking ability reverses its meaning. 'Chikarabusoku' is the word for insufficient ability.",
+      "reason_jp": "「役不足」は本来「役に対して本人の力量が余っている」という意味で、力量が足りない意味で使うのは誤用である。",
+      "scene_en": "Telling a supervisor one worries about being up to a major assignment",
+      "scene_jp": "大きな案件の担当に指名されて、力不足を心配して伝える場面"
+    }
+  ]
+}

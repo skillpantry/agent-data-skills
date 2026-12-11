@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "count": 10,
+  "note": "Respectful (sonkeigo) raises the other party's action; humble (kenjougo) lowers the speaker's own action. Forms that do not exist are null — never invent a form by pattern. SAMPLE: 10 of 30 verbs.",
+  "verbs": [
+    {
+      "verb": "言う",
+      "reading": "いう",
+      "meaning_en": "to say",
+      "sonkeigo": "おっしゃる",
+      "kenjougo": "申す／申し上げる",
+      "teineigo": "言います",
+      "notes": "申す and 申し上げる differ in usage, not in degree of humility: 申す is used for one's own statements and for stating one's name （田中と申します), while 申し上げる is used when conveying something to the other party (e.g. ご連絡申し上げます, お礼を申し上げます)."
+    },
+    {
+      "verb": "見る",
+      "reading": "みる",
+      "meaning_en": "to see, to look at",
+      "sonkeigo": "ご覧になる",
+      "kenjougo": "拝見する",
+      "teineigo": "見ます",
+      "notes": "拝見する humbles the speaker's own act of looking at or reading something — typically materials, documents, or items received from or connected with the other party. It is not restricted to objects the other party owns, but it is not used for scenery or films in general."
+    },
+    {
+      "verb": "行く",
+      "reading": "いく",
+      "meaning_en": "to go",
+      "sonkeigo": "いらっしゃる",
+      "kenjougo": "参る／伺う",
+      "teineigo": "行きます",
+      "notes": "伺う is used when going to a place connected with the other party (their office, their home, and so on) to visit them; 参る is the general humble form for going anywhere."
+    },
+    {
+      "verb": "来る",
+      "reading": "くる",
+      "meaning_en": "to come",
+      "sonkeigo": "いらっしゃる／お見えになる／お越しになる",
+      "kenjougo": "参る",
+      "teineigo": "来ます",
+      "notes": "お見えになる and お越しになる stress arrival or a visit; the humble form 参る is shared with 行く."
+    },
+    {
+      "verb": "いる",
+      "reading": "いる",
+      "meaning_en": "to be, to exist (animate)",
+      "sonkeigo": "いらっしゃる",
+      "kenjougo": "おる",
+      "teineigo": "います",
+      "notes": "おります is built from the humble verb おる plus the polite ending ます — a humble form in polite dress, not a plain teineigo form. いらっしゃる is shared with 行く and 来る."
+    },
+    {
+      "verb": "食べる",
+      "reading": "たべる",
+      "meaning_en": "to eat",
+      "sonkeigo": "召し上がる",
+      "kenjougo": "いただく",
+      "teineigo": "食べます",
+      "notes": "召し上がる covers both eating and drinking; いただく is also the humble verb for receiving in general."
+    },
+    {
+      "verb": "聞く",
+      "reading": "きく",
+      "meaning_en": "to hear, to listen, to ask",
+      "sonkeigo": "お聞きになる",
+      "kenjougo": "伺う／拝聴する",
+      "teineigo": "聞きます",
+      "notes": "伺う is for asking or hearing from a superior, while 拝聴する is specifically for listening attentively to a talk or presentation."
+    },
+    {
+      "verb": "知る",
+      "reading": "しる",
+      "meaning_en": "to know, to learn",
+      "sonkeigo": "ご存じだ",
+      "kenjougo": "存じる／存じ上げる",
+      "teineigo": "知ります",
+      "notes": "ご存じだ is the respectful expression corresponding to 知っている ('to know, to be aware of'); it is a noun-based form, not a verb conjugation. For not knowing, the humble negative 存じません is far more polite than 知りません. Of the humble forms, 存じる is used for knowing things/facts, and 存じ上げる for knowing a person."
+    },
+    {
+      "verb": "する",
+      "reading": "する",
+      "meaning_en": "to do",
+      "sonkeigo": "なさる",
+      "kenjougo": "いたす",
+      "teineigo": "します",
+      "notes": "いたす appears in set humble phrases such as お願いいたします and ご連絡いたします; なさる has the irregular polite form なさいます."
+    },
+    {
+      "verb": "もらう",
+      "reading": "もらう",
+      "meaning_en": "to receive",
+      "sonkeigo": null,
+      "kenjougo": "いただく／頂戴する",
+      "teineigo": "もらいます",
+      "notes": "もらう has no special respectful verb of its own. The giving relationship is expressed from the other side: when the other party gives something to you, their action is くださる (the respectful form of くれる), and your receiving it is いただく／頂戴する."
+    }
+  ]
+}
