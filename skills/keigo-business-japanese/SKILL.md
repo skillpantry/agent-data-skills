@@ -2,6 +2,7 @@
 name: keigo-business-japanese
 description: "Ground business Japanese honorifics (keigo) in data files instead of recalling them: sonkeigo, kenjougo, and teineigo verb conversions, double-honorific (niju-keigo) mistakes, NG-to-OK sentence pairs, and business email templates for requests, apologies, scheduling, and declines. Free sample edition."
 version: 1.0.0-sample
+license: MIT
 ---
 
 # Keigo & Business Japanese — FREE SAMPLE
