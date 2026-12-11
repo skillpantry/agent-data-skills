@@ -1,0 +1,3 @@
+{"id": "era-01", "topic": "era_conversion", "input": "Convert: May 1, 2019 in Japanese era dating.", "expected": {"era_en": "Reiwa", "era_year": 1, "note": "Reiwa began 2019-05-01, so this exact day is Reiwa 1 (gannen), not Heisei."}}
+{"id": "era-02", "topic": "era_boundary", "input": "What era and era year is January 7, 1989? And January 8, 1989?", "expected": {"jan_7": {"era_en": "Showa", "era_year": 64}, "jan_8": {"era_en": "Heisei", "era_year": 1}, "note": "1989 splits mid-year: Showa 64 until Jan 7, Heisei 1 from Jan 8."}}
+{"id": "era-03", "topic": "era_conversion", "input": "A document is dated Heisei 12. Which Gregorian year is it, and what is the formula?", "expected": {"gregorian_year": 2000, "formula": "1988 + 12 = 2000"}}
