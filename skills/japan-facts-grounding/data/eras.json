@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "notes": [
+    "Era changes happen mid-year: a single Gregorian year can contain two eras. Always check the month and day, not only the year.",
+    "Conversion: gregorian_year = era_year + offset, for dates on or after the era start date and on or before its end date.",
+    "Japan used a lunisolar calendar until 1872; the Gregorian calendar was adopted from 1873-01-01. Day-level conversion for dates before 1873 is therefore not 1:1 with the old calendar's dates."
+  ],
+  "eras": [
+    {
+      "era_en": "Meiji",
+      "era_jp": "明治",
+      "start": "1868-10-23",
+      "end": "1912-07-29",
+      "offset": 1867,
+      "formula": "gregorian_year = meiji_year + 1867",
+      "note": "start is the proclamation date (1868-10-23, old-calendar 9/8). The era was officially applied retroactively to the beginning of 1868, and pre-1873 dates use the old lunisolar calendar, so day-level use of this start date needs the calendar caveat in the pack notes."
+    },
+    {
+      "era_en": "Taisho",
+      "era_jp": "大正",
+      "start": "1912-07-30",
+      "end": "1926-12-24",
+      "offset": 1911,
+      "formula": "gregorian_year = taisho_year + 1911"
+    },
+    {
+      "era_en": "Showa",
+      "era_jp": "昭和",
+      "start": "1926-12-25",
+      "end": "1989-01-07",
+      "offset": 1925,
+      "formula": "gregorian_year = showa_year + 1925"
+    },
+    {
+      "era_en": "Heisei",
+      "era_jp": "平成",
+      "start": "1989-01-08",
+      "end": "2019-04-30",
+      "offset": 1988,
+      "formula": "gregorian_year = heisei_year + 1988"
+    },
+    {
+      "era_en": "Reiwa",
+      "era_jp": "令和",
+      "start": "2019-05-01",
+      "end": null,
+      "offset": 2018,
+      "formula": "gregorian_year = reiwa_year + 2018"
+    }
+  ]
+}

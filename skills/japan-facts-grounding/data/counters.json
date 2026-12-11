@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "count": 5,
+  "note": "readings_1_to_10 is given in full only where the readings are irregular; for regular counters the pattern field states the rule. Irregular readings are the main reason to consult this file instead of guessing. SAMPLE: 5 of 32 counters.",
+  "counters": [
+    {
+      "counter": "本",
+      "reading_base": "ほん",
+      "counts": "long, thin, cylindrical objects (bottles, pens, umbrellas, trees, phone calls, films)",
+      "irregular": true,
+      "readings_1_to_10": [
+        "いっぽん",
+        "にほん",
+        "さんぼん",
+        "よんほん",
+        "ごほん",
+        "ろっぽん",
+        "ななほん",
+        "はっぽん",
+        "きゅうほん",
+        "じっぽん"
+      ],
+      "pattern": "Sound changes at 1, 3, 6, 8, 10 (gemination and/or rendaku).",
+      "example": {
+        "jp": "ビールを3本ください。",
+        "en": "Three bottles of beer, please."
+      }
+    },
+    {
+      "counter": "匹",
+      "reading_base": "ひき",
+      "counts": "small animals (dogs, cats, fish, insects)",
+      "irregular": true,
+      "readings_1_to_10": [
+        "いっぴき",
+        "にひき",
+        "さんびき",
+        "よんひき",
+        "ごひき",
+        "ろっぴき",
+        "ななひき",
+        "はっぴき",
+        "きゅうひき",
+        "じっぴき"
+      ],
+      "pattern": "Sound changes at 1, 3, 6, 8, 10.",
+      "example": {
+        "jp": "猫が2匹います。",
+        "en": "There are two cats."
+      }
+    },
+    {
+      "counter": "枚",
+      "reading_base": "まい",
+      "counts": "flat, thin objects (paper, shirts, tickets, plates)",
+      "irregular": false,
+      "readings_1_to_10": null,
+      "pattern": "Regular: number + まい (いちまい、にまい、さんまい ...).",
+      "example": {
+        "jp": "切符を2枚買いました。",
+        "en": "I bought two tickets."
+      }
+    },
+    {
+      "counter": "人",
+      "reading_base": "にん",
+      "counts": "people",
+      "irregular": true,
+      "readings_1_to_10": [
+        "ひとり",
+        "ふたり",
+        "さんにん",
+        "よにん",
+        "ごにん",
+        "ろくにん",
+        "ななにん",
+        "はちにん",
+        "きゅうにん",
+        "じゅうにん"
+      ],
+      "pattern": "1 and 2 are completely irregular (ひとり、ふたり); 4 is よにん, not しにん. 7 is commonly ななにん.",
+      "example": {
+        "jp": "学生が4人います。",
+        "en": "There are four students."
+      }
+    },
+    {
+      "counter": "階",
+      "reading_base": "かい",
+      "counts": "floors of a building",
+      "irregular": true,
+      "readings_1_to_10": [
+        "いっかい",
+        "にかい",
+        "さんがい",
+        "よんかい",
+        "ごかい",
+        "ろっかい",
+        "ななかい",
+        "はっかい",
+        "きゅうかい",
+        "じっかい"
+      ],
+      "pattern": "3rd floor is さんがい (rendaku), unlike 回 where 3 is さんかい. Gemination at 1, 6, 8, 10.",
+      "example": {
+        "jp": "トイレは3階です。",
+        "en": "The restroom is on the third floor."
+      }
+    }
+  ]
+}
