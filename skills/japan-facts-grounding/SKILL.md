@@ -2,6 +2,7 @@
 name: japan-facts-grounding
 description: "Ground everyday Japan facts in data files instead of recalling them: Japanese era date conversion (Meiji, Taisho, Showa, Heisei, Reiwa) with exact mid-year boundaries, counter word readings (san-bon, san-gai and other irregulars), prefectures, traditional units (tsubo, tatami), and national holiday rules including substitute holidays. Free sample edition."
 version: 1.0.0-sample
+license: MIT
 ---
 
 # Japan Facts Grounding — FREE SAMPLE
